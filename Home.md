@@ -8,4 +8,3 @@ Et plus particulièrement les cas particuliers suivants :
 -	Avis préalable
 -	Présence d’un compte administrateur
 -	Mise en place d’un compte signataire
-
