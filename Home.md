@@ -10,4 +10,4 @@ Et plus particulièrement les cas particuliers suivants :
 -	Mise en place d’un compte signataire
 
 # Recueille PO
-- Voir les fichiers audio des cas particuliers. 
+- Voir les fichiers audio des cas particuliers (Fichiers RECORD, lisible avec VLC). 
